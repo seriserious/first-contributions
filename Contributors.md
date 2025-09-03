@@ -36,6 +36,7 @@
 - [Nidhi Yadav] (https://github.com/Nidhi-nd)
 - [Sharmila] (https://github.com/SharmilaNagarajan1)
 - [YG-paaleee] (https://github.com/YG-paaleee)
+- [Chanwoo Park](https://github.com/seriserious)
 - [Hiamnshu Pandey] (https://github.com/Himanshu817324)
 - [Junya Katouda] (https://github.com/katoudaj)
 - [CJ Nwogu] (https://github.com/cjnw)
